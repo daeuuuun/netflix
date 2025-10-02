@@ -1,0 +1,85 @@
+.row {
+  position: relative;
+  margin-top: 20px;
+  padding: 0 40px;
+}
+
+.title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.movies {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+}
+
+.movies::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.posterWrapper {
+  position: relative;         /* HoverCard의 absolute 기준 */
+  width: 200px;
+  height: 300px;
+  flex: 0 0 auto;
+}
+
+.posterWrapper::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -220px;      /* HoverCard의 높이만큼 */
+  height: 220px;    /* HoverCard의 높이와 동일 */
+}
+
+.poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform .25s ease;
+  cursor: pointer;
+}
+.poster:hover { transform: scale(1.05); z-index: 5; }
+
+/* 좌우 버튼 */
+.leftBtn,
+.rightBtn {
+  position: absolute;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+  display: none; /* 기본 숨김 */
+  height: 300px;
+}
+
+.wrapper:hover .leftBtn,
+.wrapper:hover .rightBtn {
+  display: block; /* ✅ hover 시 나타남 */
+}
+
+.leftBtn {
+  left: 0;
+}
+
+.rightBtn {
+  right: 0;
+}

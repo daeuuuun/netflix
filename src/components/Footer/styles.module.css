@@ -1,0 +1,38 @@
+.footer {
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #757575;
+  padding: 40px 20px;
+  font-size: 14px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.contact {
+  margin-bottom: 20px;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.links li {
+  cursor: pointer;
+}
+
+.links li:hover {
+  text-decoration: underline;
+}
+
+.lang select {
+  background: #000;
+  border: 1px solid #333;
+  color: #757575;
+  padding: 6px;
+  border-radius: 2px;
+}

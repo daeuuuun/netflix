@@ -1,0 +1,30 @@
+.container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: url("https://assets.nflxext.com/ffe/siteui/vlv3/fcfcd5ee-d40a-43d7-bebc-9e9aae7f7798/web/KR-ko-20250922-TRIFECTA-perspective_f7352cdb-69fa-441d-a421-ca4fff9145e6_large.jpg")
+  no-repeat center center / cover;
+  display: flex;
+  flex-direction: column;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+
+.logoWrapper {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  z-index: 2;
+}
+
+.logo {
+  height: 40px;
+}
